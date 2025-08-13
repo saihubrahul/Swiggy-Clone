@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Mulish', sans-serif;
+}
+
+.navbar {
+    height: 80px;
+    background-color: white;
+    display: flex;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+}
+
+.nav-address {
+    font-size: 12pt;
+    font-weight: 800;
+    text-decoration: underline;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 20%;
+}
+
+.right {
+    display: flex;
+    width: 80%;
+    justify-content: flex-end;
+}
+
+.right ul {
+    display: flex;
+    text-decoration: none;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-evenly;
+    color: #3d4152;
+    font-size: 16px;
+    font-weight: 700;
+    position: relative;
+    cursor: pointer;
+    gap: 20px;
+    padding: 0 30px;
+}
+
+.hero-text {
+    text-align: start;
+}
+
+.category {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.category img {
+    width: 144px;
+    height: 184px;
+}
+
+.hr-line {
+    opacity: 0.2;
+}
+
+.top-restaurants {
+    width: 85%;
+
+}
+
+.title {
+    font-size: 21px;
+    text-align: start;
+
+}
+
+.restaurant-header {
+    width: 273px;
+    height: 182px;
+    background: url(../img/subway.avif) center/cover no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 9%;
+    display: flex;
+    align-items: flex-end;
+    text-align: center;
+    justify-content: center;
+}
+
+.top-restaurants-title {
+    color: white;
+    font-size: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 2px rgb(0, 0, 0.5; ) font-family: 'Mulish';
+}
+
+.restaurant {
+    width: 273px;
+    display: inline;
+}
+
+.restaurant-name {
+    font-size: 18px;
+    font-weight: 700;
+    text-align: left;
+    padding-left: 15px;
+}
+
+.restaurant-rating {
+    font-size: 16px;
+    font-weight: 600;
+    text-align: left;
+    padding-left: 20px;
+
+}
+
+.restaurant-desc,
+.restaurant-location {
+    font-size: 16px;
+    color: rgba(2, 6, 12, 0.6);
+    text-align: left;
+    padding-left: 15px;
+}
+
+.list {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 15px;
+}
+
+.kfc {
+    background: url("../img/kfc.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.mcd {
+    background: url("../img/Mc.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+.stb {
+    background: url("../img/chineese.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.restaurant-list{
+    width:85%;   
+}
+.filter-list{
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+}
+.filter-list li{
+    border: 1px solid black;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    height: 30px;
+}
+.footer{
+    width:85%;
+}
+.row1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.row1 img{
+    width: 204px;
+    height: 64px;
+}
+
+.row1 h2{
+    font-size: 20px;
+    color: #3c3f45;
+}
+
+.one{
+
+}
+.footer-footer-logo{
+    width: 160;
+    height: 49px;
+}
+
+.copyrigth{
+    font-size: 16px;
+    color: #323236;
+}
+
+.row2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.footer-list{
+    list-style-type: none;
+    text-align: start;
+    font-size: 16px;
+    color: #606369;
+}
+.footer-list li{
+    padding-top: 10px;
+    cursor: pointer;
+}
+.symbols{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
